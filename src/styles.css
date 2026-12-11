@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #17233c;
+  background: #f4f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page {
+  display: grid;
+  min-height: 100vh;
+  padding: 24px;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at 50% 0%, #e5ecff 0, transparent 48%),
+    #f4f6fb;
+}
+
+.checker {
+  width: min(100%, 480px);
+  padding: 48px;
+  border: 1px solid #e8ebf3;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgb(34 54 94 / 10%);
+}
+
+.eyebrow {
+  margin-bottom: 12px;
+  color: #5869db;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+h1 {
+  margin: 0;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(2rem, 8vw, 2.7rem);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 1.15;
+}
+
+.description {
+  margin: 12px 0 32px;
+  color: #71809b;
+  font-size: 1rem;
+}
+
+.number-form label {
+  display: block;
+  margin-bottom: 9px;
+  color: #36435d;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+}
+
+.controls input {
+  width: 100%;
+  min-width: 0;
+  height: 52px;
+  padding: 0 15px;
+  border: 1px solid #dfe4ef;
+  border-radius: 11px;
+  outline: none;
+  color: #17233c;
+  background: #fff;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.controls input::placeholder {
+  color: #a4aec0;
+}
+
+.controls input:focus {
+  border-color: #6675e8;
+  box-shadow: 0 0 0 3px rgb(102 117 232 / 15%);
+}
+
+.controls button {
+  flex: 0 0 auto;
+  min-width: 106px;
+  height: 52px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 11px;
+  color: #fff;
+  background: #5365db;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.controls button:hover {
+  background: #4052c7;
+}
+
+.controls button:active {
+  transform: translateY(1px);
+}
+
+.controls button:focus-visible {
+  outline: 3px solid rgb(83 101 219 / 35%);
+  outline-offset: 3px;
+}
+
+.result {
+  margin: 22px 0 0;
+  padding: 15px 16px;
+  border-radius: 11px;
+  color: #34446a;
+  background: #f1f3ff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  .checker {
+    padding: 32px 24px;
+  }
+
+  .controls {
+    flex-direction: column;
+  }
+
+  .controls button {
+    width: 100%;
+  }
+}
